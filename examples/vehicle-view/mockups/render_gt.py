@@ -120,11 +120,11 @@ def render(demo, path):
     if demo:
         text("3250",400,98,32,WHITE,"o",glow=6)
         text("RPM · corte 7400",400,124,10,GRAY,"b")
-        text("[helper pending — no source in ANE]",400,138,8,DIM,"r")
+        text("[helper CAN 0x040 pending — no source in ANE]",400,138,8,DIM,"r")
     else:
         text("----",400,98,32,DIM,"o")
         text("RPM · corte 7400",400,124,10,GRAY,"b")
-        text("[helper pending — no source in ANE]",400,138,8,DIM,"r")
+        text("[helper CAN 0x040 pending — no source in ANE]",400,138,8,DIM,"r")
 
     # center column: gear + speed + odo
     gx,gy,gw,gh=348,196,104,64

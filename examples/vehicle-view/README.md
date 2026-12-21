@@ -19,7 +19,7 @@ not to runtime behavior.
 
 - **RPM arc with 28 shift LEDs** (green → amber → red → blue → purple), limiter band at
   7.4–8, cyan fill band, digital RPM readout. RPM has **no source in the ANE** — the arc
-  is driven by the simulator only (a native CAN helper is the planned real
+  is driven by the simulator only (native helper over CAN 0x040 is the planned real
   source). `[V]` absence verified in the ANE property map.
 - **Center column**: gear badge (ShiftPos enum), speed readout, odometer.
 - **Left column**: raw TIRE parameter (PSI and bar in simulation), IG/ACC cells, LOW FUEL warning, STR ANG
@@ -43,7 +43,7 @@ Design previews (rendered from the same geometry the AS3 draws, not captures of 
 | LOW FUEL | `vehicleinformation.LowFuelWarning` | `[V]` |
 | STR ANG | `vehicleinformation.SteeringAngle` | `[V]` field exists; `[GAP]` unit/scale |
 | TIRE / TRANS / AVH / HBA | `DiagCoreService.DU_VehicleParamInfoReq` → `reply.can_param` (one-shot) | `[V]` pattern copied from stock `VIEW_MODE_SERVICE_DIAG`; `[GAP]` raw-value semantics |
-| RPM | — | `[GAP]` no ANE source; planned native CAN helper |
+| RPM | — | `[GAP]` no ANE source; planned native helper over CAN 0x040 |
 | Oil/Water temp, oil press, fuel % | — | `[GAP]` no ANE source (`DspInfo_VsmFavorite_*` in vehicle_customization are cluster display *settings*, not measurements) |
 
 The presenter owns named service instances. It initializes them, attaches listeners and calls start. It subscribes vehicle properties on ACTIVE, removes listeners on teardown, and stops/finalizes the instances it started/initialized. Missing speed displays as `--`. The live speed and tire fields display raw values pending unit verification. Simulation labels its known model units.

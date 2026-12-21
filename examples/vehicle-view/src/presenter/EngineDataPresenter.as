@@ -4,7 +4,7 @@
 //    SteeringAngle (public fields confirmed in the ANE ABC).
 //  - DiagCoreService.getInstance -> initialize -> start -> DU_VehicleParamInfoReq.call()
 //    + "StatusUpdate" listener -> reply.can_param — pattern from VIEW_MODE_SERVICE_DIAG.
-//  - RPM: does NOT exist in the ANE (native CAN helper pending) — the view's
+//  - RPM: does NOT exist in the ANE (native helper over CAN 0x040 pending) — the view's
 //    setRpm() API is ready for when the helper exists.
 //  - Simulation fallback: if the vehicle service bus is unavailable (lab/emulation), the
 //    presenter drives the view from CarSimulator instead. See src/sim/CarSimulator.as.
