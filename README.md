@@ -32,6 +32,7 @@ without a vehicle.
 | `docs/07-packaging.md` | the package format the unit's installer consumes |
 | `docs/08-build-and-test.md` | building, simulators, previewing without hardware |
 | `docs/09-faq-pitfalls.md` | 15 pitfalls that cost real development time |
+| `docs/10-home-menu-tiles-and-launch.md` | home tiles, factory icons, labels, launch |
 
 ## Examples
 
