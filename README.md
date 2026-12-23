@@ -55,3 +55,11 @@ English. Keep probes and claims reproducible (compiler version, exact flags).
 ## License
 
 MIT — see `LICENSE`.
+
+## Support
+
+I build and share projects for free. If something I made was useful to you, or you
+just want to support what I do, consider buying me a coffee. No pressure, every cup
+is appreciated.
+
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/c0rnel)
