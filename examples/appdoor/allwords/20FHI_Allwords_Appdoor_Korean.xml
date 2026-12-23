@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.0">
+<file datatype="plaintext" original="Appdoor">
+<header/>
+<body>
+<trans-unit resname="APD_TITLE"><source>INFOTAINMENT TURBO</source></trans-unit>
+<trans-unit resname="APD_SUBTITLE"><source>앱 설치 관리자</source></trans-unit>
+<trans-unit resname="APD_COL_APP"><source>앱</source></trans-unit>
+<trans-unit resname="APD_COL_STATUS"><source>상태</source></trans-unit>
+<trans-unit resname="APD_COL_ACTION"><source>동작</source></trans-unit>
+<trans-unit resname="APD_BTN_OPEN"><source>열기</source></trans-unit>
+<trans-unit resname="APD_BTN_INSTALL"><source>설치</source></trans-unit>
+<trans-unit resname="APD_BTN_CANCEL"><source>취소</source></trans-unit>
+<trans-unit resname="APD_BTN_CONFIRM"><source>확인</source></trans-unit>
+<trans-unit resname="APD_BTN_BACK"><source>뒤로</source></trans-unit>
+<trans-unit resname="APD_ST_ACTIVE"><source>활성</source></trans-unit>
+<trans-unit resname="APD_ST_STAGED"><source>대기 중</source></trans-unit>
+<trans-unit resname="APD_FOOT_INIT"><source>daemon: (연결 안 됨)</source></trans-unit>
+<trans-unit resname="APD_FOOT_MISSING"><source>daemon: 연결 안 됨 ({0} 없음)</source></trans-unit>
+<trans-unit resname="APD_FOOT_CONNECTED"><source>daemon: 연결됨 · 활성 {0} · 대기 {1}</source></trans-unit>
+<trans-unit resname="APD_CONSENT_TITLE"><source>설치 동의</source></trans-unit>
+<trans-unit resname="APD_CONSENT_VERSION"><source>버전 v{0}</source></trans-unit>
+<trans-unit resname="APD_CONSENT_SOURCE"><source>출처: USB (appdoor 메모리)</source></trans-unit>
+<trans-unit resname="APD_CONSENT_SHA"><source>SHA-256 지문 (install.json):</source></trans-unit>
+<trans-unit resname="APD_CONSENT_WARN"><source>확인하면 이 버전만 승인됩니다 (sha 연동).</source></trans-unit>
+<trans-unit resname="APD_PROG_TITLE"><source>설치 중…</source></trans-unit>
+<trans-unit resname="APD_PROG_WAITING"><source>대기 중…</source></trans-unit>
+<trans-unit resname="APD_PROG_WAIT_COMMIT"><source>동의 저장됨 — daemon 반영 대기…</source></trans-unit>
+<trans-unit resname="APD_PROG_COMMITTED"><source>완료 — 앱이 설치됨</source></trans-unit>
+<trans-unit resname="APD_PROG_REJECT"><source>거부됨 — 패키지가 대기 목록에 없음</source></trans-unit>
+<trans-unit resname="APD_SAFE_MODE"><source>SAFE_MODE — 설치 비활성화됨</source></trans-unit>
+<trans-unit resname="APD_ERR_NOT_STAGED"><source>설치: 대기 목록에 {0} 없음</source></trans-unit>
+<trans-unit resname="APD_ERR_WRITE"><source>동의 저장 오류 ({0})</source></trans-unit>
+<trans-unit resname="APD_OPEN_PENDING"><source>{0} 열기: 실행(Q2 loadBytes) 미검증</source></trans-unit>
+</body>
+</file>
+</xliff>
